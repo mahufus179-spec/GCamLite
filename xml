@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <name>iPhone_Vivid_Clear_A9</name>
+    <device>Oppo A9 2020</device>
+    <version>LMC 8.4 R18</version>
+
+    <!-- iPhone Vivid Color -->
+    <saturation>
+        <rear>1.15</rear>
+        <front>1.10</front>
+    </saturation>
+
+    <contrast>
+        <rear>1.05</rear>
+        <front>1.0</front>
+    </contrast>
+
+    <!-- Auto Clear / Sharp -->
+    <sharpness>
+        <rear>1.35</rear>
+        <front>1.25</front>
+    </sharpness>
+
+    <clarity>
+        <rear>1.20</rear>
+        <front>1.10</front>
+    </clarity>
+
+    <denoise>
+        <rear>0.75</rear>
+        <front>0.70</front>
+    </denoise>
+
+    <!-- Warm Vivid Tone -->
+    <whiteBalance>
+        <mode>Auto</mode>
+        <red>1.10</red>
+        <green>1.00</green>
+        <blue>0.92</blue>
+        <temperature>Warm Vivid</temperature>
+    </whiteBalance>
+
+    <!-- HDR Auto Clear -->
+    <hdr>
+        <mode>HDR+ Enhanced</mode>
+        <frames>15</frames>
+        <exposure>0.3</exposure>
+    </hdr>
+
+    <!-- Skin Tone Clear but Natural -->
+    <face>
+        <smoothing>0</smoothing>
+        <whitening>0</whitening>
+        <tone>Natural Vivid</tone>
+        <detail>High</detail>
+    </face>
+
+    <!-- Night Clear -->
+    <nightSight>
+        <mode>On</mode>
+        <exposure>1.3</exposure>
+        <saturation>1.10</saturation>
+        <sharpness>1.30</sharpness>
+    </nightSight>
+
+    <!-- Portrait Vivid -->
+    <portrait>
+        <blur>0.70</blur>
+        <edge>High</edge>
+        <saturation>1.15</saturation>
+    </portrait>
+</config>
